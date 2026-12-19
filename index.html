@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahmed Raafat | Backend Developer (.NET)</title>
+<meta name="description" content="Ahmed Raafat, self-taught Backend Developer working with ASP.NET Core, Entity Framework Core and SQL Server.">
+<style>
+  :root {
+    --bg: #f7f8fb; --surface: #ffffff; --text: #1a1d29; --muted: #5b6172;
+    --accent: #5b2bd6; --accent-soft: #ede7fb; --border: #e2e5ee;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f1117; --surface: #181b25; --text: #eceef5; --muted: #9aa1b5;
+      --accent: #a98bff; --accent-soft: #272037; --border: #2a2e3c; }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Segoe UI", Tahoma, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+  header.hero { padding: 80px 0 60px; text-align: center; background: linear-gradient(180deg, var(--accent-soft), var(--bg)); }
+  .hero h1 { font-size: 2.4rem; margin-bottom: 8px; }
+  .hero .role { color: var(--accent); font-weight: 600; font-size: 1.1rem; }
+  .hero p.summary { color: var(--muted); max-width: 680px; margin: 18px auto 0; }
+  .links { margin-top: 22px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 9px 20px; border-radius: 8px; border: 1px solid var(--accent); color: var(--accent); font-weight: 600; }
+  .btn.solid { background: var(--accent); color: #fff; }
+  .btn:hover { text-decoration: none; opacity: 0.9; }
+
+  section { padding: 50px 0; }
+  section h2 { font-size: 1.6rem; margin-bottom: 24px; }
+  .about p { color: var(--muted); max-width: 760px; margin-bottom: 12px; }
+
+  .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+  .skill { background: var(--surface); border: 1px solid var(--border); padding: 6px 14px; border-radius: 999px; font-size: 0.92rem; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; }
+  .card h3 { font-size: 1.15rem; margin-bottom: 6px; }
+  .card .desc { color: var(--muted); font-size: 0.95rem; flex-grow: 1; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0; }
+  .tag { background: var(--accent-soft); color: var(--accent); font-size: 0.78rem; padding: 3px 10px; border-radius: 6px; }
+  .status { font-size: 0.8rem; color: var(--muted); margin-bottom: 8px; }
+  .card .card-links a { margin-right: 14px; font-weight: 600; font-size: 0.95rem; }
+
+  .contact p { color: var(--muted); }
+  footer { text-align: center; padding: 30px 0; color: var(--muted); border-top: 1px solid var(--border); font-size: 0.9rem; }
+  @media (max-width: 600px) { .hero h1 { font-size: 1.8rem; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="container">
+    <h1>Ahmed Raafat</h1>
+    <div class="role">Self-taught Backend Developer (.NET)</div>
+    <p class="summary">
+      I have been learning software development on my own for about 1.5 years, focusing on backend
+      development with C# and ASP.NET Core. I build REST APIs with Entity Framework Core and SQL Server,
+      and I write clean, organized code.
+    </p>
+    <div class="links">
+      <a class="btn solid" href="https://github.com/ahmaadraafatt">GitHub</a>
+      <a class="btn" href="https://linkedin.com/in/ahmed-raafat-741a76343">LinkedIn</a>
+      <a class="btn" href="#projects">Projects</a>
+    </div>
+  </div>
+</header>
+
+<section class="about">
+  <div class="container">
+    <h2>About Me</h2>
+    <p>
+      I am a self-taught developer with no formal computer science degree. Everything I know came from
+      courses, books, and building projects on my own. Since I started, I have finished six backend projects,
+      each one adding new concepts such as authentication, many-to-many relationships, search with pagination,
+      and Clean Architecture.
+    </p>
+    <p>
+      I am currently building a larger project, a Flight Booking System, and I plan to deploy it so it can be
+      tested live.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span class="skill">C#</span>
+      <span class="skill">ASP.NET Core Web API</span>
+      <span class="skill">Entity Framework Core</span>
+      <span class="skill">SQL Server</span>
+      <span class="skill">LINQ</span>
+      <span class="skill">JWT Authentication</span>
+      <span class="skill">ASP.NET Identity</span>
+      <span class="skill">Unit Testing</span>
+      <span class="skill">Clean Architecture</span>
+      <span class="skill">Swagger & Postman</span>
+      <span class="skill">Git & GitHub</span>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <h2>Projects</h2>
+    <div class="grid">
+
+      <article class="card">
+        <div class="status">In progress</div>
+        <h3>Flight Booking System</h3>
+        <p class="desc">A flight booking backend inspired by an airline booking platform. I am building the backend step by step and plan to deploy it for live testing.</p>
+        <div class="tags"><span class="tag">ASP.NET Core</span><span class="tag">EF Core</span><span class="tag">SQL Server</span></div>
+        <div class="card-links"><a href="https://github.com/ahmaadraafatt">GitHub</a></div>
+      </article>
+
+      <article class="card">
+        <h3>BookStoreApi</h3>
+        <p class="desc">A bookstore API with a many-to-many relationship between books and authors, search with filtering and pagination, and an endpoint to remove an author from a book.</p>
+        <div class="tags"><span class="tag">ASP.NET Core 9</span><span class="tag">EF Core</span><span class="tag">Pagination</span></div>
+        <div class="card-links"><a href="https://github.com/ahmaadraafatt/BookStoreApi">GitHub</a></div>
+      </article>
+
+      <article class="card">
+        <h3>SchoolProject</h3>
+        <p class="desc">A school management API built with Clean Architecture across five layers (Data, Infrastructure, Service, Core, API), with many-to-many relationships between students, subjects, and departments.</p>
+        <div class="tags"><span class="tag">Clean Architecture</span><span class="tag">EF Core</span><span class="tag">SQL Server</span></div>
+        <div class="card-links"><a href="https://github.com/ahmaadraafatt">GitHub</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Web API with Authentication</h3>
+        <p class="desc">A department management API with registration, login, and JWT authentication using ASP.NET Identity. I also built a console app and an HTML page that consume its endpoints.</p>
+        <div class="tags"><span class="tag">JWT</span><span class="tag">Identity</span><span class="tag">Swagger</span></div>
+        <div class="card-links"><a href="https://github.com/ahmaadraafatt">GitHub</a></div>
+      </article>
+
+      <article class="card">
+        <h3>ExpenseTrackerAPI</h3>
+        <p class="desc">An API for tracking personal expenses, with endpoints to add, update, delete, and view expenses.</p>
+        <div class="tags"><span class="tag">ASP.NET Core</span><span class="tag">CRUD</span></div>
+        <div class="card-links"><a href="https://github.com/ahmaadraafatt">GitHub</a></div>
+      </article>
+
+      <article class="card">
+        <h3>TaskManagementAPI</h3>
+        <p class="desc">A task management API with full CRUD operations. This was the first project I built completely on my own.</p>
+        <div class="tags"><span class="tag">ASP.NET Core</span><span class="tag">EF Core</span><span class="tag">CRUD</span></div>
+        <div class="card-links"><a href="https://github.com/ahmaadraafatt">GitHub</a></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="container">
+    <h2>Contact</h2>
+    <p>GitHub: <a href="https://github.com/ahmaadraafatt">github.com/ahmaadraafatt</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/ahmed-raafat-741a76343">linkedin.com/in/ahmed-raafat-741a76343</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© Ahmed Raafat</p>
+  </div>
+</footer>
+
+</body>
+</html>
